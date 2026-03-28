@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "p1bhH7FKG/Ts/1PqS8TF651x2MYxp581CIQfU0KhQ9c=",
+  "Source": "FCMB.Api",
+  "BasePath": "_content/FCMB.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

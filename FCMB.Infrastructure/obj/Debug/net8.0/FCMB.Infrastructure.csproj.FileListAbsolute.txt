@@ -1,0 +1,17 @@
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\obj\Debug\net8.0\FCMB.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\obj\Debug\net8.0\FCMB.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\obj\Debug\net8.0\FCMB.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\obj\Debug\net8.0\FCMB.Infrastructure.AssemblyInfo.cs
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\obj\Debug\net8.0\FCMB.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\bin\Debug\net8.0\FCMB.Infrastructure.deps.json
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\bin\Debug\net8.0\FCMB.Infrastructure.dll
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\bin\Debug\net8.0\FCMB.Infrastructure.pdb
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\bin\Debug\net8.0\FCMB.Application.dll
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\bin\Debug\net8.0\FCMB.Domain.dll
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\bin\Debug\net8.0\FCMB.Application.pdb
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\bin\Debug\net8.0\FCMB.Domain.pdb
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\obj\Debug\net8.0\FCMB.Inf.1C6D135F.Up2Date
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\obj\Debug\net8.0\FCMB.Infrastructure.dll
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\obj\Debug\net8.0\refint\FCMB.Infrastructure.dll
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\obj\Debug\net8.0\FCMB.Infrastructure.pdb
+C:\Users\USER\source\repos\FCMB_TEST\FCMB.Infrastructure\obj\Debug\net8.0\ref\FCMB.Infrastructure.dll
