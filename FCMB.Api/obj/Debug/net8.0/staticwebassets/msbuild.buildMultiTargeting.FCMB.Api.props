@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\FCMB.Api.props" />
-</Project>
